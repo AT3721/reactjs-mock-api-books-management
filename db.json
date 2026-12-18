@@ -1,0 +1,20 @@
+{
+  "books": [
+    {
+      "id": "2",
+      "title": "Refactoring",
+      "quantity": 3
+    },
+    {
+      "title": "You Don't Know JS",
+      "quantity": 8,
+      "id": "3"
+    },
+    {
+      "title": "New book",
+      "quantity": 2,
+      "id": "9Ew4PQ2sDG8"
+    }
+  ],
+  "$schema": "./node_modules/json-server/schema.json"
+}
